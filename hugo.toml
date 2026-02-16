@@ -1,0 +1,4 @@
+baseURL = 'https://pyred.github.io/'
+languageCode = 'en-us'
+title = 'One By Two saaar...!'
+theme = 'ananke'
